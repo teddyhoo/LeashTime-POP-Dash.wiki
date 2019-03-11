@@ -3,7 +3,7 @@ Welcome to the LeashTime-POP-Dash wiki!
 LASTEST DEV 3-10-19
 
 MENUP: New Sitter/Visit Accordion Menu (Click Paw Top Left)
-`
+
 <code>
 <div class="card panel">
   <div class="card-head card-head-xs style-primary-light collapsed" data-toggle="collapse" data-parent="#SitterVisits" data-target="#sitter-01">
@@ -42,4 +42,4 @@ MENUP: New Sitter/Visit Accordion Menu (Click Paw Top Left)
 </div>
 </code>
 
-`
+
